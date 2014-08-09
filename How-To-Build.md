@@ -12,18 +12,13 @@
     git submodule update
     ```
 
-3. Generate Depends Codes
-    ```
-    gradle generateParserAntlrSource generateTreeWalkerAntlrSource generateJflexSource generateTestAntlrSource
-    ```
-
-4. Build Jar File
+3. Build Jar File
 
     ```
     gradle fatjar
     ```
 
-5. Run Jar Test
+4. Run Jar Test
     ```
     java -jar build/libs/ShakaApktool.jar
     ```
