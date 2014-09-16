@@ -1,4 +1,3 @@
 Welcome to the ShakaApktool wiki!
 
-ShakaApktool是使用AspectJ切面编程方式对原Apktool增强的项目.  
-ShakaApktool定位于保护和突破保护的对立之中.
+It is NOT intended for piracy and other non-legal uses. It could be used for localizing, adding some features or support for custom platforms and other GOOD purposes. Just try to be fair with authors of an app, that you use and probably like.
