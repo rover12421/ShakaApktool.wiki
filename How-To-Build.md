@@ -37,7 +37,7 @@ Build Again
 
 2. Update Submodel `apktool`
     ```
-    git submodule update --remote
+    git submodule update
     ```
 
 3. Build Jar File
