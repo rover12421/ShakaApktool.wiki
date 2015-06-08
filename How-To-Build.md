@@ -6,7 +6,10 @@ Build First
     ```
     git clone https://github.com/rover12421/ShakaApktool.git
     ```
-
+or(ignore 'git submodule' later)
+    ```
+    git clone --recursive https://github.com/rover12421/ShakaApktool.git
+    ```
 2. Init and Update Submodel `apktool`
 
     ```
