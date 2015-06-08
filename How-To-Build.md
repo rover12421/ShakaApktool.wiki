@@ -4,7 +4,7 @@ Build First
 1. Download `ShakaApktool` Source
 
     ```
-    git clone git@github.com:rover12421/ShakaApktool.git
+    git clone https://github.com/rover12421/ShakaApktool.git
     ```
 
 2. Init and Update Submodel `apktool`
