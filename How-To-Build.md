@@ -26,7 +26,7 @@ or(ignore 'git submodule' later)
 
 4. Run Jar Test
     ```
-    java -jar build/libs/ShakaApktool.jar
+    java -jar shaka.cli/build/libs/shaka.cli.jar
     ```
 
 <br>
@@ -51,5 +51,5 @@ Build Again
 
 4. Run Jar Test
     ```
-    java -jar build/libs/ShakaApktool.jar
+    java -jar shaka.cli/build/libs/shaka.cli.jar
     ```
